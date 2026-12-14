@@ -143,6 +143,8 @@ fbq('init','1678547590026817');fbq('track','PageView');
     try { sessionStorage.setItem('ebook_name', name); sessionStorage.setItem('ebook_email', email); } catch (e) {}
 
     var go = function () { window.location.href = 'cam-on-ebook.html'; };
+    // Meta Pixel: ghi nhận một người nhận Ebook (sự kiện riêng, không lẫn với Lead của trang mua hành trình)
+    if (!trap && typeof fbq === 'function') { fbq('track', 'CompleteRegistration', { content_name: 'Ebook 7 Thoi Quen' }); }
     if (!LEAD_URL || trap) { go(); return; }
 
     var payload = JSON.stringify({ name: name, phone: phone, email: email, source: 'ebook-7-thoi-quen', website: trap });
