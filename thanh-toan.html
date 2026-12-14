@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Thanh Toán – Tìm Lại Sự Thảnh Thơi Trong 14 Ngày</title>
+<title>Thanh Toán · 14 Ngày Bắt Đầu Đi Từ Kiệt Sức Đến Thảnh Thơi</title>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"/>
 <style>
   :root {
@@ -364,15 +364,6 @@ src="https://www.facebook.com/tr?id=1678547590026817&ev=PageView&noscript=1"
     </div>
   </div>
 
-  <!-- Countdown -->
-  <div class="countdown-wrap">
-    <div class="countdown-icon">⏳</div>
-    <div>
-      <div class="countdown-text">Đơn hàng giữ chỗ trong</div>
-      <div class="countdown-timer" id="timer">15:00</div>
-    </div>
-  </div>
-
   <!-- Order summary -->
   <div class="card">
     <div class="card-title">🛒 Đơn hàng của bạn</div>
@@ -382,7 +373,7 @@ src="https://www.facebook.com/tr?id=1678547590026817&ev=PageView&noscript=1"
     </div>
 
     <div class="order-row">
-      <span class="order-name">🌿 Hành Trình 14 Ngày – Tìm Lại Sự Thảnh Thơi</span>
+      <span class="order-name">🌿 Hành Trình 14 Ngày Tìm Lại Sự Thảnh Thơi</span>
       <span class="order-price">479.000đ</span>
     </div>
 
@@ -596,22 +587,6 @@ function openZaloWithMessage() {
     window.open('https://zalo.me/0972155200', '_blank');
   });
 }
-
-// --- Countdown 15 phút ---
-let timeLeft = 15 * 60;
-const timerEl = document.getElementById('timer');
-const interval = setInterval(() => {
-  if (timeLeft <= 0) {
-    clearInterval(interval);
-    timerEl.textContent = 'Hết giờ';
-    timerEl.style.color = '#e05c5c';
-    return;
-  }
-  timeLeft--;
-  const m = String(Math.floor(timeLeft / 60)).padStart(2, '0');
-  const s = String(timeLeft % 60).padStart(2, '0');
-  timerEl.textContent = `${m}:${s}`;
-}, 1000);
 
 // --- Copy functions ---
 function copyText(text) {
